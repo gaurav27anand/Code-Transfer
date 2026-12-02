@@ -1,24 +1,5 @@
-pipeline {
-  agent any
-  environment {
-    BB_URL = "https://your-bitbucket-server.com"
-    PR_ID = "123"
-    PROJECT = "MYPROJ"
-    REPO = "my-repo"
-    BB_USER = credentials('bb-user')
-    BB_PASS = credentials('bb-pass')
-  }
-  stages {
-    stage('Delete PR') {
-      steps {
-        script {
-          sh """
-          curl -X DELETE \
-            -u "$BB_USER:$BB_PASS" \
-            "$BB_URL/rest/api/1.0/projects/$PROJECT/repos/$REPO/pull-requests/$PR_ID"
-          """
-        }
-      }
-    }
-  }
-}
+SGA Safety Analytics is a proposed India-based private technology venture focused on developing AI-powered pharmacovigilance and safety governance software.
+
+I intend to make a proposed founder equity investment of approximately USD 3,000. I will be actively involved in technology development, product architecture and business strategy, subject to the Firm's approval of my Outside Business Activity.
+
+The venture is currently at an early stage and is intended to be bootstrapped using founders' contributions. No external fundraising or solicitation of investors is currently planned.
